@@ -1,0 +1,5 @@
+Ou la boucle s'est arretee : La trame 8 a ete commencee pendant la pause, mais la version fautive n'a pas appele EndFrame parce que shouldRender etait faux. L'appel suivant a WaitFrame est reste bloque; les trames suivantes, y compris apres la remise du casque, n'ont jamais commence.
+
+Pourquoi aucun message n'est apparu : Le runtime attend simplement la fin de la trame precedente. Il ne signale pas necessairement cette attente comme une erreur : l'application reste bloquee dans WaitFrame et n'execute plus de code qui pourrait afficher un message.
+
+Ce que je fais maintenant a chaque trame : Je pompe les evenements, attends la trame, la commence, synchronise les actions, rends seulement si shouldRender est vrai, puis appelle toujours EndFrame hors du test de rendu. Ainsi chaque debut a sa fin et la boucle peut reprendre apres une pause.

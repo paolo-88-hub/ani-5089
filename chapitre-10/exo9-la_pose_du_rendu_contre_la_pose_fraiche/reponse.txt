@@ -1,0 +1,5 @@
+Ce que la couche dit vraiment : La couche de projection décrit l'image qui a été dessinée. Elle transmet donc les poses des vues et leur champ de vision tels qu'ils étaient au moment du rendu, ici un lacet de 5,0 degrés. Elle ne décrit pas la position actuelle de la tête.
+
+Ce que le compositeur en fait : Au moment de l'affichage, le compositeur connaît la pose réelle, ici 6,4 degrés. En la comparant à la pose de rendu fournie, il calcule l'écart de 1,4 degré et reprojette l'image pour compenser le mouvement survenu pendant le rendu.
+
+Pourquoi la pose fraiche ne corrige rien : Si l'on soumet 6,4 degrés, le compositeur croit que l'image a été dessinée depuis cette pose. Il calcule alors un écart nul et n'applique aucune correction, alors que l'image vient de la pose à 5,0 degrés. Le décalage de 1,4 degré reste visible; il faut soumettre la pose du rendu.

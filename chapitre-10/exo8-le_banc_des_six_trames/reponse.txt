@@ -1,0 +1,3 @@
+Pourquoi la trame 5 reprend sur l'image 2 : Les trames 3 et 4 ne dessinent rien et n'empruntent donc aucune image de l'anneau. L'index reste à 2 après la trame 2; la trame 5 reprend cette image, puis l'anneau avance.
+
+Pourquoi on finit une trame sans rien dessiner : Chaque trame commencée doit être terminée, même quand le casque est posé et qu'aucune couche n'est soumise. Le système attend une fin pour chaque début; sans cet appel, la boucle peut rester bloquée et ne pas reprendre.

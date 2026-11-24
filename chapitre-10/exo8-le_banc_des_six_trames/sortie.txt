@@ -1,0 +1,7 @@
+image on rend couches soumises index d'image
+1 OUI 1 0
+2 OUI 1 1
+3 NON 0 -
+4 NON 0 -
+5 OUI 1 2
+6 OUI 1 0
