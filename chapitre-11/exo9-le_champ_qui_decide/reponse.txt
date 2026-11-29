@@ -1,0 +1,5 @@
+Ce qui a change : Entre les deux lancements, seul le champ desc.backend passe de Simulateur à CasqueOpenXR. Aucun casque ni runtime OpenXR n’étant disponible pour cette démonstration, l’initialisation OpenXR simulée échoue et la fabrique reprend le simulateur; casque.png montre honnêtement ce repli.
+
+Ce qui n'a pas change : La fonction dessinerSceneMetier, sa pose fixe et les objets dessinés sont identiques dans les deux lancements. La fabrique choisit le backend une fois à la création de session; le code métier ne lit pas ce choix et ne contient pas de branche par backend. diff.txt est donc vide.
+
+Ou je testerais si j'avais un casque : Je lancerais la même application avec le champ réglé sur CasqueOpenXR, un runtime OpenXR actif et le casque connecté. Je vérifierais dans le journal que le backend OpenXR est réellement initialisé, puis comparerais la même scène et la même pose avec la capture du simulateur.

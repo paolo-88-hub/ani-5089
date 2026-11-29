@@ -1,0 +1,7 @@
+Fichier source étudié : Nkentseu/Kernel/Runtime/NKXR/src/NKXR/Backend/NkXrOpenXRBackend.cpp (2 150 lignes).
+
+Decision 1 : Le commentaire de l’en-tête explique le chargement dynamique du loader et l’absence de lien statique. Cela évite qu’une DLL OpenXR absente empêche l’exécutable de démarrer avant même que le programme puisse choisir un autre backend, comme le simulateur.
+
+Decision 2 : Le commentaire de LoadActiveRuntimeDirect décrit le repli direct par registre Khronos, manifeste puis bibliothèque, en réduisant le travail du loader à l’essentiel. Cela évite d’exiger que le loader standard soit installé ou fourni pour accéder au runtime actif. Le commentaire borne aussi ce raccourci : il ne gère pas les couches d’API ni plusieurs runtimes simultanément.
+
+Decision 3 : ExtractLibraryPath fait un scan borné du manifeste au lieu d’utiliser un parseur JSON complet. Le commentaire justifie ce choix par la forme réelle de l’entrée — un manifeste machine généré par l’installeur avec environ cinq clés plates — et par la dépendance de sérialisation évitée. Il assume qu’un manifeste exotique peut casser le scan; le chemin du manifeste est journalisé pour permettre le diagnostic. Le code traite aussi les antislashs doublés des chemins Windows.

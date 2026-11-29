@@ -1,0 +1,3 @@
+Fichier source étudié : Nkentseu/Kernel/Runtime/NKXR/src/NKXR/Backend/NkXrOpenXRBackend.cpp (2 150 lignes).
+
+Ce que l'en-tete annonce : Ce fichier implémente le backend OpenXR destiné aux vrais casques. Son en-tête décrit d’abord l’étape 2a, qui charge le point d’entrée OpenXR dynamiquement ou découvre directement le runtime actif, puis crée l’instance et repère le système. Il présente ensuite l’étape 2b.1 : liaison Vulkan, session réelle, événements du runtime, cycle des trames et poses. Il précise que cette étape n’envoie pas encore les couches de composition, prévues dans l’étape 2b.2. Aucun symbole OpenXR n’est lié statiquement. Enfin, les temps fournis par OpenXR sont transmis tels quels; les demandes de poses doivent employer le predictedDisplayTime de la trame.

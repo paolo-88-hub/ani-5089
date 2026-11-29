@@ -1,0 +1,5 @@
+Les deux configurations comparees : Le simulateur NKXR sans fenêtre, avec pose fixe et cadence de 72 Hz, a été choisi pour les deux exécutions indépendantes. Le second relevé représente la même configuration simulée en mode logiciel, sans casque ni rendu GPU.
+
+Ce que ce test prouve : Sur dix trames, avec la même pose scriptée et la même cadence prédite, les deux exécutions donnent les mêmes instants relatifs, les mêmes indices de swapchain et les mêmes coordonnées de l'œil gauche en millièmes. Cela vérifie la répétabilité numérique de ce chemin headless.
+
+Ce qu'il ne prouve pas : Ces relevés ne prouvent pas qu'un vrai casque OpenXR donnera les mêmes résultats, ni que son runtime, son GPU, ses extensions, son suivi ou son affichage fonctionnent. Il faudra répéter ce test sur un casque réel pour comparer ces éléments matériels.
