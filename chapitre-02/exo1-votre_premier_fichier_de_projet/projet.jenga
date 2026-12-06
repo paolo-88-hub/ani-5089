@@ -1,0 +1,13 @@
+from Jenga import *
+
+with workspace("PremierProjetWks", location="."):
+    configurations(["Debug", "Release"])
+
+    with project("PremierProjet"):
+        consoleapp()
+        language("C++")
+        cppdialect("C++17")
+        location(".")
+        files(["main.cpp"])
+        objdir("%{wks.location}/Build/Obj/%{cfg.buildcfg}-%{cfg.system}/%{prj.name}")
+        targetdir("%{wks.location}/Build/Bin/%{cfg.buildcfg}-%{cfg.system}/%{prj.name}")
