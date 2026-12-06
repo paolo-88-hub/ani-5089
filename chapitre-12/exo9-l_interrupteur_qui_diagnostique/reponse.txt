@@ -1,0 +1,5 @@
+﻿Ce qui m'a etonne : Avec le post-traitement actif, de fortes auréoles sombres apparaissent aux jonctions du plafond et des murs, ainsi qu'autour de la porte. Le mur gauche présente aussi des stries verticales.
+
+Le poste que j'ai coupe : J'ai lancé la même scène avec MASALLE_POST=1 puis MASALLE_POST=0, en gardant MASALLE_OMBRES=0, la caméra verrouillée et la même échelle. Le code permet aussi d'activer ou couper les ombres avec MASALLE_OMBRES, sans recompiler : il suffit de relancer l'application avec l'autre valeur. Le commutateur post-traitement coupe tout le groupe NK_SS_POST_PROCESS, qui comprend notamment tonemapping, bloom, FXAA et SSAO.
+
+Ce que la comparaison a montre : Les auréoles et les stries visibles avec le post-traitement actif disparaissent quand ce groupe est coupé ; leur cause se trouve donc dans la chaîne de post-traitement, pas dans les ombres de la lumière ni dans la géométrie de la scène. L'image devient aussi plus sombre, car ce commutateur coupe également le tonemapping. Cette comparaison identifie le groupe responsable, sans prétendre isoler lequel de ses effets produit seul les stries.

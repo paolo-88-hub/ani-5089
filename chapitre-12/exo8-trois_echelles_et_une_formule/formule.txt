@@ -1,0 +1,3 @@
+﻿Ma formule : Le temps GPU médian (en µs) est estimé par 0,00199781 × les pixels par œil + 916,46 µs de coût fixe. J'ai ajusté cette droite aux trois mesures ci-dessus (921600, 665856 et 451584 pixels par œil). Chaque mesure provient d'une exécution distincte de MaSalle/src/main.cpp avec le backend Vulkan, la vue verrouillée et 500 images ; les 500 requêtes de timestamp GPU étaient valides. Le temps CPU indiqué est la durée médiane d'enregistrement du graphe. Les captures sont des PNG enregistrés directement depuis la cible hors écran, sans annotation.
+
+Ce qu'elle predit a 0,60 : À 60 % de l'échelle, la cible mesure 768 × 432, soit 331776 pixels par œil. La formule donne 0,00199781 × 331776 + 916,46 = 1579,29 µs, soit environ 1579 µs de temps GPU médian prédit.

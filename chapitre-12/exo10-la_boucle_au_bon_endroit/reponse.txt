@@ -1,0 +1,5 @@
+﻿Ce qui etait double : La version fautive met à jour la position du cube rouge dans la boucle des deux yeux. Elle applique donc deux fois le pas fixe de 13,89 mm par trame. Après 20 trames, le déplacement relevé est de 556 mm, au lieu d'environ 278 mm.
+
+Ce que la correction a rendu : La mise à jour de la scène est maintenant faite une seule fois avant le calcul des deux positions d'œil. Le champ scene passe de 2 à 1 par trame ; le déplacement est de 14 mm par trame au lieu de 28 mm. Les journaux ont été écrits par trame.cpp lors de deux exécutions de 20 trames : MASALLE_MODE_FAUTIF=1 pour avant.txt, puis 0 pour apres.txt. GPU et CPU sont relevés en microsecondes ; GPU vient des timestamps Vulkan et CPU mesure la préparation et la soumission de la scène.
+
+Comment je l'ai vu sans mesurer : En regardant le cube rouge bouger devant la porte pendant l'exécution fautive, il traversait la salle beaucoup trop vite. Le symptôme visible est sa vitesse doublée, pas une image qui ralentit.
