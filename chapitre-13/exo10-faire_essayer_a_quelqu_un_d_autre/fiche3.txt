@@ -1,0 +1,13 @@
+SIMULATION FICTIVE - exemple a remplacer par un essai reel
+Fiche 3 - profil simule : personne habituée aux jeux video, novice en VR
+
+Tache annoncee avant l'essai : rejoindre deux reperes puis se tourner pour regarder le repere situe derriere.
+Avant l'essai : reglages presentes et possibilite d'arreter a tout moment, sans justification, annoncee.
+Pendant l'essai : accompagnement a cote et espace degage. Aucun signe d'arret observe dans ce scenario simule.
+Apres l'essai seulement : questions posees apres avoir retire le casque; reponses notees sans les suggerer.
+
+Reglages choisis : teleportation; rotation par crans; angle de 15 degres; vignettage active.
+Duree de l'essai : 5 minutes.
+Note de 1 a 10 : 7.
+Le plus desagreable : devoir refaire plusieurs crans pour orienter precisement la vue.
+A quel moment precis : en arrivant au deuxieme repere et en pivotant pour viser le repere place derriere, les crans depassaient parfois l'orientation voulue.

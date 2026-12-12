@@ -1,0 +1,7 @@
+Les quatre fautes de la version naturelle : utiliser directement la direction inclinée du regard peut faire plonger quand on regarde vers le bas, monter quand on regarde vers le haut, incliner le déplacement latéral avec le roulis de la tête, et provoquer une division instable ou par zéro lorsque le regard est vertical. Aplatir la direction, la renormaliser et vérifier sa longueur au sol corrige ces problèmes.
+
+Ce que j'applique le decalage : je calcule un décalage à partir du regard horizontal et du manche, puis je l'applique aux poses suivies préparées pour le rendu : tête, mains, articulations et objets tenus. La géométrie fixe de la salle garde sa transformation dans le monde ; les poses du corps restent ainsi cohérentes avec le décor.
+
+Pourquoi je n'ecris jamais dans la pose : la pose vient du suivi réel et son historique sert à la prédiction. La modifier artificiellement peut créer une vitesse apparente énorme, perturber la prédiction, puis être écrasée par la mesure suivante. Le déplacement doit rester dans le décalage appliqué au monde, sans falsifier les données du suivi.
+
+Transparence sur les captures : regard-bas.png et corrige.png sont des captures du rendu de bureau de MaSalle, produites avec le mode de démonstration du code livré : même regard incliné vers le bas, même poussée avant et même durée de 18 images à 72 Hz. Elles ne proviennent pas d'un casque XR. MaSalle ne suit pas les mains ; le code livré applique néanmoins le décalage aux poses des mains, articulations et objets tenus lorsqu'elles sont fournies.

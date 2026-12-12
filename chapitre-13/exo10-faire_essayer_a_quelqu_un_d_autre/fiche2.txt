@@ -1,0 +1,13 @@
+SIMULATION FICTIVE - exemple a remplacer par un essai reel
+Fiche 2 - profil simule : personne sensible aux changements de mouvement
+
+Tache annoncee avant l'essai : rejoindre deux reperes puis se tourner pour regarder le repere situe derriere.
+Avant l'essai : reglages presentes et possibilite d'arreter a tout moment, sans justification, annoncee.
+Pendant l'essai : accompagnement a cote et espace degage. Au premier ralentissement des gestes, essai arrete immediatement; aucune demande de continuer.
+Apres l'arret : seulement une fois le casque retire, questions posees si la personne accepte; reponses notees sans les suggerer.
+
+Reglages choisis : teleportation; rotation par crans; angle de 15 degres; vignettage active.
+Duree de l'essai : 1 minute 30 secondes, arrete au premier signe.
+Note de 1 a 10 : 4.
+Le plus desagreable : sensation de decalage au moment du pivot.
+A quel moment precis : apres le premier deplacement, au debut du pivot par crans pour regarder vers le repere derriere.

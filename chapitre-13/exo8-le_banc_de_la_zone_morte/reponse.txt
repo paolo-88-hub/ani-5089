@@ -1,0 +1,3 @@
+Ce que l'utilisateur sent avec le seuillage : quand le manche franchit la zone morte, la vitesse apparaît d'un coup au lieu de repartir doucement de zéro. Ce saut rend les petits ajustements difficiles et peut donner une sensation d'à-coup au démarrage.
+
+Pourquoi je retire la zone morte : je veux conserver une commande progressive près du centre. Je retire d'abord la partie morte, puis je remets le reste à l'échelle pour atteindre la vitesse maximale quand le manche est poussé à fond. Ainsi, le seuil ne crée pas de saut de vitesse et l'utilisateur garde un meilleur contrôle fin.
