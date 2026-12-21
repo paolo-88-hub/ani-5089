@@ -1,0 +1,5 @@
+﻿Ma hauteur de lettre : 26 mm, calculée par 1500 / 57 = 26 (division entière). Je garde cette même hauteur physique aux trois distances et ancre le panneau au monde. Les vues jointes sont des simulations monoculaires, faute de casque.
+
+A quelle distance ca cesse d'etre lisible : avec une densité d’environ 21 pixels par degré, la lettre mesure environ 41 pixels à 75 cm, 20 pixels à 150 cm et 10 pixels à 300 cm. Elle atteint le seuil pratique à 150 cm ; la lecture cesse entre 150 et 300 cm.
+
+Ce que j'ai supprime du texte : j’ai retiré les explications longues et les détails secondaires. Le panneau garde seulement deux consignes courtes : « Bienvenue dans la salle. Prenez le temps d'observer. » (53 caractères, retours à la ligne compris), sous la limite de 100 caractères.

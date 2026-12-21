@@ -1,0 +1,8 @@
+Ce qui se passe a 90 et a 270 degres :
+Dans cette convention, la source est exactement sur le cote a ces deux lacets. Sa projection laterale est nulle : les gains gauche et droit sont donc egaux (500 milliemes chacun). Les positions avant/arriere sont differentes, mais le panoramique stereo lateral seul ne les distingue pas.
+
+Ce que le passe-bas ajoute au volume :
+L'occlusion a trois rayons reduit d'abord le volume selon le nombre de trajets bloques. Le passe-bas assombrit ensuite le son en attenuant les frequences aigues, comme un mur le ferait acoustiquement. Il complete donc l'effet de volume, sans remplacer le calcul d'occlusion. Le dessin et les releves sont des simulations, car je n'ai pas de casque pour capturer la scene en VR.
+
+Ce que j'entends si j'oublie l'orientation :
+Les gains ne suivent plus le tour de tete : les huit valeurs restent identiques et la source semble collee a l'auditeur au lieu de rester fixe dans la piece.

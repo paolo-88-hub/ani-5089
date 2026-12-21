@@ -1,0 +1,8 @@
+Mon seuil de produit scalaire :
+J'utilise le seuil strict 0,75 entre la normale de la paume gauche et la direction du visage. Le menu apparait seulement si leur produit scalaire depasse ce seuil. Les deux images fournies sont des simulations monoculaires, car je n'ai pas de casque VR pour faire des captures dans le casque.
+
+Pourquoi j'emploie la pose de visee :
+La pose de visee de la main droite donne l'origine et la direction du rayon, donc le pointeur suit le geste de pointage. La pose de paume sert a ancrer le menu, pas a viser les boutons.
+
+Ce que j'ai ajoute pour qu'on ne rate pas les boutons :
+J'ai dessine le rayon jusqu'au bouton survole, prevu de grandes zones de bouton et declenche une vibration courte quand le rayon intersecte un bouton. Le rayon et le test d'intersection sont representes dans menu.cpp.
