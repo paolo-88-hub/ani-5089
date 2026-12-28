@@ -1,0 +1,5 @@
+﻿Ce que je vois si je me dessine moi-meme : la tête distante apparaît exactement à la position de ma propre tête. Depuis la caméra, je me retrouve à l’intérieur du cube et l’image devient une grande surface de couleur unie ; les objets de la salle semblent avoir disparu. Le filtre de mon identifiant empêche d’appliquer et de dessiner mes propres paquets.
+
+Comment je sais ou l'autre regarde : un petit repère jaune est placé sur la face avant de son cube de tête et tourne avec son orientation. Sa direction montre vers où son regard est dirigé.
+
+Pourquoi trois cubes suffisent : un cube aplati représente la tête et deux cubes allongés représentent les mains. Leurs positions et orientations rendent visibles les gestes principaux ; le cerveau imagine facilement le corps et l’intention, tandis qu’un corps complet mal animé détournerait l’attention.

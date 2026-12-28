@@ -1,0 +1,5 @@
+﻿Mon debit a vingt hertz : avec trois poses de 28 octets et 8 octets d’en-tête, un paquet pèse 92 octets. Huit personnes à 20 Hz utilisent 92 × 8 × 20 = 14 720 octets par seconde, soit 14,375 ko/s (environ 14,38 ko/s).
+
+Ce que coute la cadence d'affichage : passer de 20 à 72 envois par seconde multiplie le débit par 3,6 : huit personnes passent de 14 720 à 52 992 octets/s. Il suffit de dessiner à 72 images/s et de recevoir à 20 Hz ; l’interpolation remplit les images entre les paquets.
+
+Ce que je fais quand plus rien n'arrive : je prolonge brièvement le mouvement avec la dernière vitesse connue, mais je borne l’extrapolation à 100 ms. Au-delà, je garde la dernière position et j’arrête le glissement jusqu’à la prochaine pose reçue.

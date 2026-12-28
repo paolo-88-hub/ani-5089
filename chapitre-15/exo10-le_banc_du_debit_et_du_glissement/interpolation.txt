@@ -1,0 +1,11 @@
+image : 0, fraction : 0, position : 0
+image : 1, fraction : 100, position : 100
+image : 2, fraction : 200, position : 200
+image : 3, fraction : 300, position : 300
+image : 4, fraction : 400, position : 400
+image : 5, fraction : 500, position : 500
+image : 6, fraction : 600, position : 600
+image : 7, fraction : 700, position : 700
+image : 8, fraction : 800, position : 800
+image : 9, fraction : 900, position : 900
+image : 10, fraction : 1000, position : 1000
