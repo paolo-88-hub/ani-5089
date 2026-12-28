@@ -1,5 +1,5 @@
-﻿Mes deux ports : le port 7778 sert uniquement aux balises de découverte UDP. Le port 7777 est réservé au jeu et aux échanges de poses.
+﻿Mes deux ports : les balises de découverte sont diffusées en UDP sur le port 7778, une fois par seconde. Le port 7777 reste réservé au jeu ; une balise annonce ce port pour chaque hôte.
 
-Comment je retire un hote parti : je mémorise l'instant de la dernière balise reçue pour chaque adresse. Si aucune nouvelle balise n'arrive pendant cinq secondes, je retire cet hôte de la liste.
+Comment je retire un hote parti : je garde l’instant de la dernière balise reçue pour chaque adresse IPv4. Si l’âge dépasse cinq secondes, je retire l’adresse de la liste. La réception est non bloquante, donc l’attente d’un paquet ne suspend pas la boucle.
 
-Quand la saisie manuelle sert : si la diffusion UDP est bloquée par le WiFi, le pare-feu ou la séparation du réseau en plusieurs groupes, je peux saisir l'adresse IPv4 de l'autre machine pour lancer la connexion sur le port 7777.
+Quand la saisie manuelle sert : si le réseau bloque la diffusion ou sépare les machines en groupes, je saisis l’adresse IPv4 de l’autre machine. Le programme sélectionne cette adresse sur le port UDP 7777, envoie une requête de contact et l’ajoute à la liste en attendant ses balises.
