@@ -1,0 +1,5 @@
+﻿Mon pas d'aimantation : les deux coins du mur sont arrondis au multiple de 10 cm le plus proche. Le premier coin est fixé au clic gauche et le second suit le point visé pendant que le bouton reste tenu.
+
+Pourquoi l'apercu n'est pas un element : pendant le geste, le fantôme est seulement dessiné à partir du coin de départ et du coin courant. Il n'est pas ajouté à la liste des murs et ne crée donc aucune commande dans l'historique à chaque mouvement. Au relâchement du clic gauche, le dernier aperçu devient un mur et une seule commande de création peut être enregistrée.
+
+Comment je desactive l'aimantation : je maintiens le bouton droit pendant la pose pour désactiver temporairement l'arrondi. En le relâchant, l'aimantation à 10 cm reprend. La grille au sol est visible uniquement pendant un geste de construction.

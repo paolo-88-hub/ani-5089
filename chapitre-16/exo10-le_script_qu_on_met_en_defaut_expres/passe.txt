@@ -1,0 +1,2 @@
+PASSE : tous les controles bloquants sont satisfaits.
+SIMULATION : aucune livraison executee. Ajouter --agir pour agir.

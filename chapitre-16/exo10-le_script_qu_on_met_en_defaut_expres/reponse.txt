@@ -1,0 +1,5 @@
+﻿L'ordre de mes controles : je verifie d'abord Release, puis la presence de la cle, son absence du depot, le nombre d'appareils, et enfin le journal. Les trois premiers risques compromettent la livraison ou la signature ; sans appareil, la verification est impossible. Le journal manquant reste un rappel non bloquant.
+
+Pourquoi il ne fait rien par defaut : une commande lancee par habitude ou depuis un mauvais dossier ne doit pas publier un paquet. Le script annonce une simulation et n'execute la livraison qu'avec l'option explicite --agir.
+
+Un controle que j'ai ajoute apres l'avoir vu se tromper : je retire les sequences ANSI avant de compter les appareils. Sinon les codes de couleur de la sortie du detecteur peuvent etre pris pour du texte et fausser le nombre d'appareils. Le script compte ensuite uniquement les lignes APPAREIL:.

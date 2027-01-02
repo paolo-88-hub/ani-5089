@@ -1,0 +1,5 @@
+﻿Pourquoi ma commande porte l'etat d'avant : chaque commande conserve l'etat complet juste avant et juste apres l'action. Annuler restaure directement l'etat d'avant ; annuler POSER retire donc bien l'objet, sans essayer de deviner une operation inverse.
+
+Ce qui arrive si je ne vide pas la pile de refaire : apres une annulation, une nouvelle action part d'un etat different. Si l'ancienne commande reste dans la pile, REFAIRE peut reappliquer une action qui ne correspond plus au lieu courant et produire un historique incoherent. POSER vide donc la pile defaites.
+
+Une action que j'ai eu du mal a annuler : une commande qui deplace un objet et change aussi sa couleur est difficile a annuler si elle ne garde que l'ancienne position. Il faut soit conserver les deux champs avant et apres dans une seule commande claire, soit separer le deplacement et le changement de couleur en deux actions.
